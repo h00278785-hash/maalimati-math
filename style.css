@@ -1,0 +1,22 @@
+*{box-sizing:border-box}body{font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,'Noto Naskh Arabic',sans-serif;margin:0;background:#faf7ff;color:#222}
+header{background:#5e60ce;color:#fff;padding:20px 16px;text-align:center}
+header h1{margin:0 0 6px 0;font-size:1.9rem}
+.tagline{margin:0;opacity:.98}
+main{max-width:980px;margin:22px auto;padding:0 16px}
+.card{background:#fff;border:1px solid #eee;border-radius:12px;box-shadow:0 2px 10px rgba(0,0,0,.04);padding:16px;margin-bottom:16px}
+.ask-row{display:flex;gap:8px;align-items:center}
+#question{flex:1;padding:12px 14px;font-size:1rem;border:1px solid #ccc;border-radius:10px}
+#askBtn{padding:12px 18px;border:none;border-radius:10px;background:#6930c3;color:#fff;font-weight:700;cursor:pointer}
+#askBtn:hover{filter:brightness(1.05)}
+.hints{margin-top:10px;display:flex;flex-wrap:wrap;gap:8px}
+.hint{background:#f1edff;border:1px solid #e0dcff;padding:6px 10px;border-radius:999px;font-size:.95rem;cursor:pointer}
+.hint:hover{background:#eae6ff}
+.answer h2{margin-top:0}
+#output{line-height:1.8}
+.step{background:#fbfbff;border-right:4px solid #5e60ce;padding:10px;margin:6px 0;border-radius:8px}
+footer{max-width:980px;margin:20px auto 40px auto;padding:0 16px;color:#555}
+.units{display:flex;flex-wrap:wrap;gap:8px}
+.unit{padding:10px 12px;border-radius:999px;border:1px solid #e0dcff;background:#f7f5ff;cursor:pointer}
+.unit.active{background:#5e60ce;color:#fff;border-color:#5e60ce}
+.tips{margin-top:10px;color:#333}
+.tips ul{margin:6px 0 0 0}

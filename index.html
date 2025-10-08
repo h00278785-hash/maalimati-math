@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>معلمتي تساعدني بالرياضيات – الصف السادس</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>📚 معلمتي تساعدني بالرياضيات</h1>
+    <p class="tagline">الصف السادس – شعبة 5 | عمل الطالبة: <b>بدريّة خالد</b></p>
+  </header>
+
+  <main>
+    <section class="lessons card">
+      <h2>📘 دروس الرياضيات – الصف السادس</h2>
+      <div class="units">
+        <button class="unit" data-unit="u1">الوحدة 1: النِّسَب والمعادلات</button>
+        <button class="unit" data-unit="u2">الوحدة 2: الكسور والأعداد العشرية والنِّسَب المئوية</button>
+        <button class="unit" data-unit="u3">الوحدة 3: إجراء عمليات على أعداد متعددة الأرقام</button>
+        <button class="unit" data-unit="u4">الوحدة 4: ضربُ الكسور وقِسمتها</button>
+      </div>
+      <div id="unitTips" class="tips"></div>
+    </section>
+
+    <div class="card">
+      <label for="question">اكتبي سؤالك هنا:</label>
+      <div class="ask-row">
+        <input id="question" type="text" placeholder="مثال: القاسم المشترك الأكبر بين 12 و 18 / 25% من 240 / 12 + 3 × 4">
+        <button id="askBtn">اسألي</button>
+      </div>
+      <div class="hints">
+        <span class="hint">ما عوامل 36؟</span>
+        <span class="hint">المضاعف المشترك الأصغر بين 6 و 8</span>
+        <span class="hint">القاسم المشترك الأكبر بين 12 و 18</span>
+        <span class="hint">25% من 200</span>
+        <span class="hint">حوّل 3/5 إلى نسبة مئوية</span>
+        <span class="hint">12 + 3 * 4</span>
+      </div>
+    </div>
+
+    <div id="answer" class="card answer">
+      <h2>الإجابة</h2>
+      <div id="output">🟡 اكتبي سؤالاً واضغطي «اسألي».</div>
+    </div>
+  </main>
+
+  <footer>
+    <small>هذا الموقع مشروع تعليمي للصف السادس – شعبة 5. إعداد الطالبة بدريّة خالد.</small>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
